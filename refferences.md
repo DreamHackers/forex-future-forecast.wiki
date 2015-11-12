@@ -14,9 +14,11 @@
 
 ### react
 * https://facebook.github.io/react/
+* http://qiita.com/tags/react
 
 ### gulp
 * http://gulpjs.com/
+* http://qiita.com/tags/gulp
 
 ### books
 * http://www.oreilly.co.jp/books/9784873115733/

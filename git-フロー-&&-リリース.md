@@ -8,9 +8,8 @@
 5. 他デベロッパーがマージさせる
 
 ## リリース時
-1. git checkout master
-2. git merge develop
-herokuがauto deployする
+developブランチをmasterにpullreqする
+最新になったmasterブランチは、herokuがauto deployする
 
 # prod
 TODO

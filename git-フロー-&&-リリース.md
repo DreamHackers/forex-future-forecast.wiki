@@ -8,8 +8,8 @@
 5. 他デベロッパーがマージさせる
 
 ## リリース時
-developブランチをmasterにpullreqする
-最新になったmasterブランチは、herokuがauto deployする
+1. developブランチをmasterにpullreqする
+2. 最新になったmasterブランチは、herokuがauto deployする
 
 # prod
 TODO

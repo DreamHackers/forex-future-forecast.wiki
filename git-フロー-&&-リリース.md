@@ -28,7 +28,6 @@ ex.)以下はv0.1.0の時に貼り付けたもの
 5. tagを付ける `vX.X.X` 内容にmilestoneのclose分のリンクを貼り付ける
 
 **※当然masterをdevelopにマージするという手順は存在しないので注意**  
-masterは常にマージされる側
 
 # prod
 TODO

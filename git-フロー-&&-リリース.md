@@ -27,5 +27,7 @@ ex.)以下はv0.1.0の時に貼り付けたもの
 4. herokuのauto deployが完了したら該当のサイトを開き、変更点をチェックし問題ないか確認する
 5. tagを付ける `vX.X.X` 内容にmilestoneのclose分のリンクを貼り付ける
 
+※当然masterをdevelopにマージするという手順は存在しないので注意
+
 # prod
 TODO

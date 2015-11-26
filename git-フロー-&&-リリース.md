@@ -29,5 +29,8 @@ ex.)以下はv0.1.0の時に貼り付けたもの
 
 **※当然masterをdevelopにマージするという手順は存在しないので注意**  
 
+### エラー時
+https://github.com/DreamHackers/forex-future-forecast/issues/46
+
 # prod
 TODO
